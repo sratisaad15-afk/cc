@@ -1,0 +1,2 @@
+LIVRE;antigone;idk;1998;99;cee67064-b8db-4dd4-a84d-dfd8eda55436
+MAGAZINE;bim;djwe;1998;12;cc21d924-51fc-4a17-9226-192fa766d717
